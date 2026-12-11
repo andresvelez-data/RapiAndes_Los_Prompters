@@ -1,0 +1,11 @@
+direccion,grafo,ox_geocode,diferencia_m
+Av. Amazonas y Av. Colón,"-0.200246, -78.490999",FALLA (InsufficientResponseError),
+Av. 6 de Diciembre y Av. Eloy Alfaro,"-0.186871, -78.479608",FALLA (InsufficientResponseError),
+Av. República de El Salvador y Portugal,"-0.181725, -78.480295",FALLA (InsufficientResponseError),
+Av. Shyris y Naciones Unidas,"-0.176616, -78.480906",FALLA (InsufficientResponseError),
+Av. Orellana y Av. 12 de Octubre,"-0.202415, -78.481205",FALLA (InsufficientResponseError),
+Amazonas y Colon,"-0.200246, -78.490999","-0.197749, -78.489993",299
+Av. 6 de Diciembre y Av. 6 de Diciembre,no encontrado,FALLA (InsufficientResponseError),
+Av. Naciones Unidas y Shyris,"-0.176616, -78.480906",FALLA (InsufficientResponseError),
+Calle Inventada y Av. Amazonas,no encontrado,FALLA (InsufficientResponseError),
+Av. Interoceánica y Pampite,no encontrado,FALLA (InsufficientResponseError),

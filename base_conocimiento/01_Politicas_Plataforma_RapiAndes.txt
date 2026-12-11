@@ -1,0 +1,48 @@
+RAPIANDES S.A.
+POLÍTICAS DE LA PLATAFORMA DE REPARTO
+(Documento ficticio para fines de evaluación del semillero.)
+
+1. OBJETIVO
+Regular cómo los repartidores de RapiAndes recogen y entregan pedidos de comida en el centro-norte de Quito.
+
+2. ZONA DE COBERTURA
+La plataforma opera en las parroquias Mariscal Sucre, Iñaquito, Belisario Quevedo y Rumipamba. Un pedido con recogida o entrega fuera de esas parroquias no puede asignarse.
+
+3. PEDIDOS SIMULTÁNEOS
+- Un repartidor en moto puede llevar como máximo 3 pedidos al mismo tiempo en su mochila.
+- Un repartidor en bicicleta puede llevar como máximo 2 pedidos al mismo tiempo.
+- Un pedido se cuenta en la mochila desde que se recoge hasta que se entrega.
+
+4. REGLA DE RECOGIDA Y ENTREGA
+Cada pedido debe recogerse en el restaurante antes de entregarse al cliente. No se puede entregar un pedido que todavía no se ha recogido.
+
+5. TIEMPO MÁXIMO DE ENTREGA
+- Comida caliente: máximo 30 minutos desde que se recoge hasta que se entrega.
+- Comida fría o bebidas: máximo 45 minutos.
+- Postres helados: máximo 20 minutos.
+Si con ningún orden posible se cumple el tiempo máximo, el repartidor debe avisar al soporte para reasignar el pedido.
+
+6. TIEMPO DE PREPARACIÓN
+El repartidor no debe llegar al restaurante antes de que el pedido esté listo. El tiempo de preparación aparece en la comanda. Si llega antes, el tiempo de espera cuenta como tiempo perdido de la ruta.
+
+7. VELOCIDADES DE PLANIFICACIÓN
+- Moto: 22 km/h promedio en el centro-norte; 15 km/h entre 17:00 y 19:30.
+- Bicicleta: 14 km/h promedio.
+- Cada parada (recogida o entrega) suma 3 minutos.
+
+8. PAGO AL REPARTIDOR
+- USD 1,50 por cada pedido entregado.
+- USD 0,35 por cada kilómetro recorrido con al menos un pedido en la mochila.
+- Bono de USD 1,00 por cada pedido entregado antes de la mitad de su tiempo máximo.
+Los kilómetros recorridos sin pedidos en la mochila no se pagan.
+
+9. CLIENTE QUE NO RESPONDE
+Si el cliente no responde, el repartidor espera 5 minutos y hace 2 llamadas. Si no hay respuesta, reporta "cliente ausente" y el pedido se devuelve al restaurante solo si este queda a menos de 1 km; si no, el repartidor conserva el pedido y se registra como no entregado.
+
+10. PEDIDOS QUE NO SE ACEPTAN
+- Bebidas alcohólicas sin verificación de mayoría de edad.
+- Pedidos con peso mayor a 8 kg.
+- Pedidos sin dirección de entrega o sin teléfono del cliente.
+
+11. DATOS OBLIGATORIOS PARA REGISTRAR UNA RUTA DE REPARTO
+Para registrar una ruta se requiere: nombre del repartidor, vehículo (moto o bicicleta), lista de pedidos con código, restaurante de recogida y dirección de entrega, orden de paradas, kilómetros totales, minutos totales y pago estimado. Si falta cualquiera de estos datos, la ruta no puede registrarse.

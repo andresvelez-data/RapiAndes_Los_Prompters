@@ -1,0 +1,1326 @@
+FICHAS DE LUGARES — RESTAURANTES DEL CENTRO-NORTE DE QUITO (muestra de 120)
+Fuente: Geoportal del Municipio de Quito (catastro_turismo_p), descargado el 01/12/2026.
+Formato: una ficha por lugar, separadas por "---". Los campos LATITUD y LONGITUD
+deben ir a la METADATA del chunk, no al texto que se convierte en embedding.
+
+---
+ID: RES-001
+Nombre: Cassolette
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: GONZALEZ SUAREZ N27-370 SAN IGNACIO
+Plazas: 43
+LATITUD: -0.199987
+LONGITUD: -78.479555
+---
+ID: RES-002
+Nombre: Jocay Marisqueria No 1
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. RIO AMAZONAS E3-20 JOSE ARIZAGA
+Plazas: 0
+LATITUD: -0.170206
+LONGITUD: -78.484824
+---
+ID: RES-003
+Nombre: Sports Planet
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AV. AMÉRICA S/N AV. NACIONES UNIDAS
+Plazas: 214
+LATITUD: -0.175078
+LONGITUD: -78.492572
+---
+ID: RES-004
+Nombre: La Casa De Vivi
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: ANDALUCIA N24318 CORDERO
+Plazas: 60
+LATITUD: -0.206202
+LONGITUD: -78.483914
+---
+ID: RES-005
+Nombre: Ch7
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: MOSCU E1011 NORUEGA
+Plazas: 60
+LATITUD: -0.186310
+LONGITUD: -78.480251
+---
+ID: RES-006
+Nombre: El Árabe
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: REINA VICTORIA E6-43 JERÓNIMO CARRIÓN
+Plazas: 96
+LATITUD: -0.204811
+LONGITUD: -78.493258
+---
+ID: RES-007
+Nombre: La Tablita Del Tartaro
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. NACIONES UNIDAS S/N AV. 6 DE DICIEMBRE
+Plazas: 48
+LATITUD: -0.176259
+LONGITUD: -78.479333
+---
+ID: RES-008
+Nombre: Salon "Panchito"
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Belisario Quevedo
+Administración zonal: La Mariscal
+Dirección: ANTONIO DE ULLOA N26159 GENERAL AGUIRRE
+Plazas: 42
+LATITUD: -0.194543
+LONGITUD: -78.497900
+---
+ID: RES-009
+Nombre: Silvita
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: LUIS CORDERO E4226 AV AMAZONAS
+Plazas: 27
+LATITUD: -0.200759
+LONGITUD: -78.492206
+---
+ID: RES-010
+Nombre: Cafetería Modelo El Bosque
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AV. DEL PARQUE S/N ALONSO DE TORRES
+Plazas: 48
+LATITUD: -0.162042
+LONGITUD: -78.497933
+---
+ID: RES-011
+Nombre: Ch Farina
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: ALONSO TORRES S/N EDMUNDO CARVAJAL
+Plazas: 120
+LATITUD: -0.162042
+LONGITUD: -78.497933
+---
+ID: RES-012
+Nombre: Kfc
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AV DEL PARQUE S/N ALONSO TORRES
+Plazas: 48
+LATITUD: -0.162042
+LONGITUD: -78.497933
+---
+ID: RES-013
+Nombre: Mc Donald´S
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AV. NACIONES UNIDAS S/N AV. DE LAS AMERICAS
+Plazas: 156
+LATITUD: -0.175078
+LONGITUD: -78.492572
+---
+ID: RES-014
+Nombre: Pizza Hut
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: Av. Edmundo Carvajal OE5-276 PASAJE Ramiro Barba
+Plazas: 60
+LATITUD: -0.160685
+LONGITUD: -78.494288
+---
+ID: RES-015
+Nombre: Su Cevicheria De La Prensa
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: Av. De la Prensa N45-31 Telegrafo Primero
+Plazas: 44
+LATITUD: -0.158289
+LONGITUD: -78.488339
+---
+ID: RES-016
+Nombre: Koko Riko No 23
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: Av. de la Prensa N49-254 Juan Holguin
+Plazas: 24
+LATITUD: -0.162491
+LONGITUD: -78.486783
+---
+ID: RES-017
+Nombre: Rincón De Francia
+Tipo: restaurante
+Categoría: lujo / 5 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: RAMÓN ROCA N21-182 AV. 9 DE OCTUBRE
+Plazas: 60
+LATITUD: -0.204298
+LONGITUD: -78.495896
+---
+ID: RES-018
+Nombre: Crepes & Waffles
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: LA RABIDA N26-249 AV. ORELLANA
+Plazas: 63
+LATITUD: -0.197866
+LONGITUD: -78.488435
+---
+ID: RES-019
+Nombre: Cafeteria Francesa Cia Ltda
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: ROCA E4-49 AV. AMAZONAS
+Plazas: 28
+LATITUD: -0.204127
+LONGITUD: -78.495436
+---
+ID: RES-020
+Nombre: Mc Donald'S
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: AV. PATRIA E8-33 AV. 6 DE DICIEMBRE
+Plazas: 132
+LATITUD: -0.208649
+LONGITUD: -78.494982
+---
+ID: RES-021
+Nombre: Pavarotti Ristorante Italiano
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: Isabel la catÓlica S/n Luis Cordero
+Plazas: 90
+LATITUD: -0.205830
+LONGITUD: -78.484106
+---
+ID: RES-022
+Nombre: El Hornero
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: VEINTIMILLA E4-66 AV. AMAZONAS
+Plazas: 82
+LATITUD: -0.202216
+LONGITUD: -78.494401
+---
+ID: RES-023
+Nombre: Banderas De La Foch
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: AV. 12 DE OCTUBRE N24-131 MARISCAL FOCH
+Plazas: 50
+LATITUD: -0.206461
+LONGITUD: -78.488196
+---
+ID: RES-024
+Nombre: Mágico Oriental
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: PÁEZ 243 JORGE WASHINGTON
+Plazas: 102
+LATITUD: -0.205532
+LONGITUD: -78.498095
+---
+ID: RES-025
+Nombre: Metro Cafe Coffee & Music
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: Av. Francisco de Orellana E6-18 La Rábida
+Plazas: 150
+LATITUD: -0.198072
+LONGITUD: -78.488101
+---
+ID: RES-026
+Nombre: La Casa De Las Menestras
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: LIZARDO GARCIA E8-149 AV. 6 DE DICIEMBRE
+Plazas: 30
+LATITUD: -0.204167
+LONGITUD: -78.488532
+---
+ID: RES-027
+Nombre: Casa Del Cangrejo Y El Pargo
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: 9 DE OCTUBRE N24-110 LUIS CORDERO
+Plazas: 60
+LATITUD: -0.200260
+LONGITUD: -78.494183
+---
+ID: RES-028
+Nombre: Los Ceviches De La 10
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: AV. 10 DE AGOSTO N21-102 SAN GREGORIO
+Plazas: 116
+LATITUD: -0.204025
+LONGITUD: -78.498139
+---
+ID: RES-029
+Nombre: La Estancia Esmeraldeña
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: WILSON E7-77 AV. DIEGO DE ALMAGRO
+Plazas: 30
+LATITUD: -0.203979
+LONGITUD: -78.491354
+---
+ID: RES-030
+Nombre: Los Motes De La Cordero
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: LUIS CORDERO E4-200 MARISCAL FOCH
+Plazas: 60
+LATITUD: -0.200654
+LONGITUD: -78.492491
+---
+ID: RES-031
+Nombre: Pizza Planet
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: JERONIMO CARRION E10-24 JOSE TAMAYO
+Plazas: 31
+LATITUD: -0.207944
+LONGITUD: -78.491485
+---
+ID: RES-032
+Nombre: Tian He
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: Ignacio de Veintimilla E2-61 Gral. Ulpiano Paez
+Plazas: 60
+LATITUD: -0.201150
+LONGITUD: -78.495765
+---
+ID: RES-033
+Nombre: Sandry
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: FOCH E10-70 AV. 12 DE OCTUBRE
+Plazas: 112
+LATITUD: -0.206643
+LONGITUD: -78.488545
+---
+ID: RES-034
+Nombre: Restaurante Formosa
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: ANDALUCIA N24-257 LUIS CORDERO
+Plazas: 65
+LATITUD: -0.206326
+LONGITUD: -78.484605
+---
+ID: RES-035
+Nombre: Puerto Manabí
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: ULPIANO PÁEZ N24-39 ALONSO DE MERCADILLO
+Plazas: 80
+LATITUD: -0.200231
+LONGITUD: -78.495409
+---
+ID: RES-036
+Nombre: Western Pizzeria
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: ANDALUCIA N24-246 LUIS CORDERO
+Plazas: 80
+LATITUD: -0.206718
+LONGITUD: -78.484304
+---
+ID: RES-037
+Nombre: Texas Chicken
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: AV. CRISTÓBAL COLÓN E9-69 AV. 6 DE DICIEMBRE
+Plazas: 128
+LATITUD: -0.201743
+LONGITUD: -78.486630
+---
+ID: RES-038
+Nombre: Hamburguesas Del Sese
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: VICENTE RAMÓN ROCA OE9-66 JOSÉ TAMAYO
+Plazas: 60
+LATITUD: -0.207939
+LONGITUD: -78.492523
+---
+ID: RES-039
+Nombre: Vm Restaurante
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: PATRIA 840 AV.10 DE AGOSTO
+Plazas: 35
+LATITUD: -0.206419
+LONGITUD: -78.498843
+---
+ID: RES-040
+Nombre: Restaurante Johanna
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: FRANCISCO DE ROBLES E4-18 9 DE OCTUBRE
+Plazas: 52
+LATITUD: -0.205099
+LONGITUD: -78.496403
+---
+ID: RES-041
+Nombre: Rincón De Franco
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: JERÓNIMO CARRION E10-66 AV. 12 DE OCTUBRE
+Plazas: 120
+LATITUD: -0.208232
+LONGITUD: -78.491288
+---
+ID: RES-042
+Nombre: Los Cebiches De La Rumiñahui
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: Francisco de salazar E10-134 E isabelA la catÓlica
+Plazas: 120
+LATITUD: -0.205129
+LONGITUD: -78.484180
+---
+ID: RES-043
+Nombre: Restaurante La Gloria
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: VALLADOLID N24-519 GENERAL SALAZAR
+Plazas: 100
+LATITUD: -0.206465
+LONGITUD: -78.482619
+---
+ID: RES-044
+Nombre: La Carnicería
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: DIEGO DE ALMAGRO N24-19 WILSON
+Plazas: 90
+LATITUD: -0.203923
+LONGITUD: -78.491260
+---
+ID: RES-045
+Nombre: Jengibre Café
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: LA RÁBIDA N26-131 LA PINTA
+Plazas: 90
+LATITUD: -0.198836
+LONGITUD: -78.488826
+---
+ID: RES-046
+Nombre: Honey & Honey
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. GRAL. ELOY ALFARO N34-511 PORTUGAL
+Plazas: 96
+LATITUD: -0.181964
+LONGITUD: -78.475746
+---
+ID: RES-047
+Nombre: Rincon La Ronda
+Tipo: restaurante
+Categoría: lujo / 5 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Bello Horizonte E8-45 Diego de Almagro
+Plazas: 240
+LATITUD: -0.196840
+LONGITUD: -78.484721
+---
+ID: RES-048
+Nombre: Tgi Friday´S
+Tipo: restaurante
+Categoría: lujo / 5 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. NACIONES UNIDAS S/N AV. 6 DE DICIEMBRE
+Plazas: 332
+LATITUD: -0.176259
+LONGITUD: -78.479333
+---
+ID: RES-049
+Nombre: Hansel Y Gretel
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. REPÚBLICA N6-114 AV. AMAZONAS
+Plazas: 164
+LATITUD: -0.189522
+LONGITUD: -78.487415
+---
+ID: RES-050
+Nombre: La Paella Valenciana
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Alpallana E7-294 Av. Diego de Almagro
+Plazas: 80
+LATITUD: -0.194821
+LONGITUD: -78.483937
+---
+ID: RES-051
+Nombre: Swing
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Mariano Aguilera E7-121 Martin Carrion
+Plazas: 200
+LATITUD: -0.194095
+LONGITUD: -78.485307
+---
+ID: RES-052
+Nombre: Pizzeria - Gelateria Venezia
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: MARIA CARRILLO E10263 AV 6 DE DICIEMBRE
+Plazas: 60
+LATITUD: -0.174176
+LONGITUD: -78.476514
+---
+ID: RES-053
+Nombre: Mi Cocina
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. 6 de Diciembre S/N GermÁn AlemÁn
+Plazas: 98
+LATITUD: -0.180541
+LONGITUD: -78.477471
+---
+ID: RES-054
+Nombre: Peters Restaurante Bar
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: GUANGUILTAGUA N37-139 CARLOS J. AROSEMENA
+Plazas: 150
+LATITUD: -0.177864
+LONGITUD: -78.472124
+---
+ID: RES-055
+Nombre: Pizza Sa
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AMAZONAS 3233 GUAYAS
+Plazas: 91
+LATITUD: -0.183451
+LONGITUD: -78.487159
+---
+ID: RES-056
+Nombre: El Antojo Manabita
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: POLONIA N31-26 VANCOUVER
+Plazas: 180
+LATITUD: -0.191642
+LONGITUD: -78.489837
+---
+ID: RES-057
+Nombre: Gran Mejillon
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Vancouver E3-32 Alemania
+Plazas: 55
+LATITUD: -0.191524
+LONGITUD: -78.491790
+---
+ID: RES-058
+Nombre: Pizzeria Roys
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV NACIONES UNIDAS SN JAPON
+Plazas: 60
+LATITUD: -0.174964
+LONGITUD: -78.484319
+---
+ID: RES-059
+Nombre: La Parrilla De Homero
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. REPÚBLICA DEL SALVADOR N36-243 AV. NACIONES UNIDAS
+Plazas: 60
+LATITUD: -0.177450
+LONGITUD: -78.479680
+---
+ID: RES-060
+Nombre: Western Bar Pizzeria
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. Eloy Alfaro N34-397 Pasaje D
+Plazas: 176
+LATITUD: -0.182922
+LONGITUD: -78.476054
+---
+ID: RES-061
+Nombre: Restaurante Pekin
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: WHYMPER N28-42 ORELLANA
+Plazas: 87
+LATITUD: -0.198729
+LONGITUD: -78.481167
+---
+ID: RES-062
+Nombre: Chacal El No 3
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. Gral. Eloy Alfaro N33-50 FERNANDO AYARZA
+Plazas: 120
+LATITUD: -0.186392
+LONGITUD: -78.478159
+---
+ID: RES-063
+Nombre: Mc Donalds
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV AMAZONAS N6114 AV REPUBLICA
+Plazas: 48
+LATITUD: -0.189522
+LONGITUD: -78.487415
+---
+ID: RES-064
+Nombre: Bocatto Da Fiorentino
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. RÍO AMAZONAS N6-114 AV. REPÚBLICA
+Plazas: 70
+LATITUD: -0.189522
+LONGITUD: -78.487415
+---
+ID: RES-065
+Nombre: Pollo Horneado Stav
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. Rio Amazonas n39-144 av. gaspar de villaroel
+Plazas: 64
+LATITUD: -0.170337
+LONGITUD: -78.484340
+---
+ID: RES-066
+Nombre: Chezjerome
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: WHYMPER N30-96 AV. LA CORUÑA
+Plazas: 60
+LATITUD: -0.197001
+LONGITUD: -78.480808
+---
+ID: RES-067
+Nombre: Westernbar
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Inglaterra E3-106 AV. REPÚBLICA
+Plazas: 180
+LATITUD: -0.186285
+LONGITUD: -78.489029
+---
+ID: RES-068
+Nombre: Don Cangrejo
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. De los Shyris N34-58 Av. RepÚblica del Salvador
+Plazas: 98
+LATITUD: -0.185095
+LONGITUD: -78.482176
+---
+ID: RES-069
+Nombre: Trattoria Sole Y Luna
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: WHYMPER N31-29 CORUÑA
+Plazas: 80
+LATITUD: -0.196119
+LONGITUD: -78.481374
+---
+ID: RES-070
+Nombre: Capuleto
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. Gral. Eloy Alfaro N32-544 Belgica
+Plazas: 108
+LATITUD: -0.188902
+LONGITUD: -78.482178
+---
+ID: RES-071
+Nombre: Las Palmeras
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: JAPON N36-87 AV. NACIONES UNIDAS
+Plazas: 192
+LATITUD: -0.178049
+LONGITUD: -78.484513
+---
+ID: RES-072
+Nombre: Los Adobes De Barlovento
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. Naciones Unidas S/N Av. de los Shyris Av. de los Shyris (c.c. Quicentro Shop
+Plazas: 48
+LATITUD: -0.176259
+LONGITUD: -78.479333
+---
+ID: RES-073
+Nombre: Stop
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Rio Amazonas 2415 Moreno Bellido
+Plazas: 102
+LATITUD: -0.191032
+LONGITUD: -78.488522
+---
+ID: RES-074
+Nombre: Sur Parrilla Gourmet
+Tipo: restaurante
+Categoría: lujo / 5 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Portugal E11-61 Catalina Aldaz
+Plazas: 131
+LATITUD: -0.181881
+LONGITUD: -78.477257
+---
+ID: RES-075
+Nombre: Cevichería El Ñato
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Japon S/N Av. Rio Amazonas
+Plazas: 112
+LATITUD: -0.183559
+LONGITUD: -78.484449
+---
+ID: RES-076
+Nombre: Dominos Pizza
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: ORELLANA N26-108 ENTRE ENRIQUE GANGOTENA Y RODRIGO DE TRIANA
+Plazas: 28
+LATITUD: -0.198520
+LONGITUD: -78.482474
+---
+ID: RES-077
+Nombre: Pizzeria Cavatelli
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Belisario Quevedo
+Administración zonal: La Mariscal
+Dirección: AV. LA GASCA OE5-65 GASPAR DE CARVAJAL
+Plazas: 30
+LATITUD: -0.196765
+LONGITUD: -78.502599
+---
+ID: RES-078
+Nombre: Restaurante Parque Nautico
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. DE LOS SHYRIS S/N ELOY ALFARO
+Plazas: 0
+LATITUD: -0.183559
+LONGITUD: -78.484449
+---
+ID: RES-079
+Nombre: Bom K Fe
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AV. JUAN JOSE VILLALENGUA OE3-59 AMÉRICA
+Plazas: 48
+LATITUD: -0.172353
+LONGITUD: -78.490824
+---
+ID: RES-080
+Nombre: Sushi -In
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Portugal N34-340 Luxemburgo
+Plazas: 55
+LATITUD: -0.182023
+LONGITUD: -78.480988
+---
+ID: RES-081
+Nombre: Los Cebiches De La Ruminahui
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AV REPUBLICA OE3266 MANOSCA
+Plazas: 100
+LATITUD: -0.177515
+LONGITUD: -78.491747
+---
+ID: RES-082
+Nombre: American Deli
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. AMAZONAS S/N AV. REPÚBLICA
+Plazas: 48
+LATITUD: -0.189522
+LONGITUD: -78.487415
+---
+ID: RES-083
+Nombre: Menestras Del Negro
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. AMAZONAS S/N AV. REPÚBLICA
+Plazas: 48
+LATITUD: -0.189522
+LONGITUD: -78.487415
+---
+ID: RES-084
+Nombre: Cajun
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. AMAZONAS N6-114 AV. REPUBLICA
+Plazas: 48
+LATITUD: -0.189522
+LONGITUD: -78.487415
+---
+ID: RES-085
+Nombre: Tropiburger
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AV. AMERICA N37-288 VILLALENGUA
+Plazas: 60
+LATITUD: -0.172533
+LONGITUD: -78.491145
+---
+ID: RES-086
+Nombre: Gus
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AMERICA 3947 BRASIL
+Plazas: 184
+LATITUD: -0.170857
+LONGITUD: -78.490266
+---
+ID: RES-087
+Nombre: Cevicheria Don Victor
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Belisario Quevedo
+Administración zonal: La Mariscal
+Dirección: AMERICA N31-63 SAN GABRIEL
+Plazas: 72
+LATITUD: -0.188425
+LONGITUD: -78.496488
+---
+ID: RES-088
+Nombre: Gran Comida China
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV ORELLANA E475 9 DE OCTUBRE
+Plazas: 100
+LATITUD: -0.196283
+LONGITUD: -78.492347
+---
+ID: RES-089
+Nombre: Cassolete Cia. Ltda.
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. BRASIL N39222 PASAJE TABORDA
+Plazas: 38
+LATITUD: -0.185929
+LONGITUD: -78.480011
+---
+ID: RES-090
+Nombre: Cevicheria Don Victor 2
+Tipo: restaurante
+Categoría: lujo / 5 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: COREA E3-30 NUÑEZ DE VELA
+Plazas: 60
+LATITUD: -0.177517
+LONGITUD: -78.487080
+---
+ID: RES-091
+Nombre: Las Menestras De La Almagro
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: AV. DIEGO DE ALMAGRO N24-139 MARISCAL FOCH
+Plazas: 60
+LATITUD: -0.203331
+LONGITUD: -78.490230
+---
+ID: RES-092
+Nombre: Chifa América 83
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: AMERICA 3602 ATAHUALPA
+Plazas: 76
+LATITUD: -0.185038
+LONGITUD: -78.495025
+---
+ID: RES-093
+Nombre: Burger King
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. Rio Amazonas N36-152 Av. Naciones Unidas
+Plazas: 130
+LATITUD: -0.177412
+LONGITUD: -78.485127
+---
+ID: RES-094
+Nombre: Cocina Manabita Don Arcadio
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: JOSÉ CALAMA E8-39 AV. 6 DE DICIEMBRE
+Plazas: 36
+LATITUD: -0.203655
+LONGITUD: -78.489577
+---
+ID: RES-095
+Nombre: Di Serggio
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. REPÚBLICA DEL SALVADOR N35-27 PORTUGAL
+Plazas: 48
+LATITUD: -0.181282
+LONGITUD: -78.480476
+---
+ID: RES-096
+Nombre: Caffe Y Nata
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: LA COLINA N26-177 ORELLANA
+Plazas: 120
+LATITUD: -0.200105
+LONGITUD: -78.483632
+---
+ID: RES-097
+Nombre: La Choza De La Carolina
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. De los Shyris S/N Portugal
+Plazas: 52
+LATITUD: -0.183559
+LONGITUD: -78.484449
+---
+ID: RES-098
+Nombre: Amir Shawarma Persa
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: TURQUIA N36-59 AV. 6 DE DICIEMBRE
+Plazas: 120
+LATITUD: -0.178727
+LONGITUD: -78.478480
+---
+ID: RES-099
+Nombre: El Dorado Restaurant
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: FEDERICO PAEZ E14-200 GUANGUILTAGUA
+Plazas: 84
+LATITUD: -0.185507
+LONGITUD: -78.474499
+---
+ID: RES-100
+Nombre: Amarantine
+Tipo: restaurante
+Categoría: tercera / 2 tenedores
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: 10 De Agosto SN Juan Pablo Saenz
+Plazas: 144
+LATITUD: -0.179925
+LONGITUD: -78.489809
+---
+ID: RES-101
+Nombre: Casa Damian
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: FRANCISCO ANDRADE MARIN N3133 AV DIEGO DE ALMAGRO
+Plazas: 92
+LATITUD: -0.191971
+LONGITUD: -78.482525
+---
+ID: RES-102
+Nombre: Zazu
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Mariano Aguilera 331 Martín Carrión
+Plazas: 84
+LATITUD: -0.194237
+LONGITUD: -78.485610
+---
+ID: RES-103
+Nombre: Restaurant El Sabroson Quiteño
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: CARRION E3-62 9 DE OCTUBRE
+Plazas: 50
+LATITUD: -0.203607
+LONGITUD: -78.496008
+---
+ID: RES-104
+Nombre: Papitas Fritas Q´Madre Al Carbón Mollejitas Asadas
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: Marieta de Veintimilla E4-192 Pasaje Alonso
+Plazas: 24
+LATITUD: -0.197068
+LONGITUD: -78.491828
+---
+ID: RES-105
+Nombre: Restaurante Jessali Ejecutivo
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: WILSON E4-235 RÍO AMAZONAS
+Plazas: 16
+LATITUD: -0.202185
+LONGITUD: -78.492616
+---
+ID: RES-106
+Nombre: Panadería Y Pastelería La Unión
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: REINA VICTORIA N25-30 AV. CRISTOBAL COLÓN
+Plazas: 49
+LATITUD: -0.200916
+LONGITUD: -78.488541
+---
+ID: RES-107
+Nombre: Fritadas Cesybel
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: JERONIMO CARRION E4-38 Y AMAZONAS
+Plazas: 52
+LATITUD: -0.203712
+LONGITUD: -78.495363
+---
+ID: RES-108
+Nombre: Mateo Y Génesis
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: 6 DE DICIEMBRE N24-61 JOAQUÍN PINTO
+Plazas: 24
+LATITUD: -0.204390
+LONGITUD: -78.490384
+---
+ID: RES-109
+Nombre: El Maple
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: JOAQUIN PINTO E768 AV DIEGO DE ALMAGRO
+Plazas: 48
+LATITUD: -0.203713
+LONGITUD: -78.491176
+---
+ID: RES-110
+Nombre: Domino´S Pizza
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Av. 6 de Diciembre N40-06 Gaspar de Villarroel
+Plazas: 55
+LATITUD: -0.170116
+LONGITUD: -78.475867
+---
+ID: RES-111
+Nombre: Brasas Argentinas
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: Naciones Unidas S/N Av. 6 de Diciembre.
+Plazas: 48
+LATITUD: -0.176259
+LONGITUD: -78.479333
+---
+ID: RES-112
+Nombre: Pepito Con Sabor Costeño
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: REINA VICTORIA N23-98 WILSON
+Plazas: 40
+LATITUD: -0.203786
+LONGITUD: -78.492007
+---
+ID: RES-113
+Nombre: Lucerito
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: N26A LA PINTA E730 E7 REINA VICTORIA
+Plazas: 40
+LATITUD: -0.199740
+LONGITUD: -78.487973
+---
+ID: RES-114
+Nombre: El Gran Shawarma De Alibaba
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. DE LOS SHYRIS N34-302 HOLANDA
+Plazas: 44
+LATITUD: -0.183005
+LONGITUD: -78.481805
+---
+ID: RES-115
+Nombre: Royal Banquet Hall
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: Diego de Almagro 1224 La Niña
+Plazas: 60
+LATITUD: -0.198868
+LONGITUD: -78.486663
+---
+ID: RES-116
+Nombre: Cebiches De La Rumiñahui
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. REPÚBLICA S/N AMAZONAS
+Plazas: 48
+LATITUD: -0.189522
+LONGITUD: -78.487415
+---
+ID: RES-117
+Nombre: Natura Gourmet Valentina
+Tipo: restaurante
+Categoría: segunda / 3 tenedores
+Parroquia: Mariscal Sucre
+Administración zonal: La Mariscal
+Dirección: Diego de Almagro N24-436 ColÓn
+Plazas: 50
+LATITUD: -0.201759
+LONGITUD: -78.488084
+---
+ID: RES-118
+Nombre: Noe Sushi Bar
+Tipo: restaurante
+Categoría: primera / 4 tenedores
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. NACIONES UNIDAS S/N AV. 6 DE DICIEMBRE
+Plazas: 72
+LATITUD: -0.176259
+LONGITUD: -78.479333
+---
+ID: RES-119
+Nombre: Kobe Sushi Express
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Iñaquito
+Administración zonal: Eugenio Espejo
+Dirección: AV. AMAZONAS S/N AV. NACIONES UNIDAS
+Plazas: 48
+LATITUD: -0.177412
+LONGITUD: -78.485127
+---
+ID: RES-120
+Nombre: La Fogata Del Bosque
+Tipo: restaurante
+Categoría: cuarta / 1 tenedor
+Parroquia: Rumipamba
+Administración zonal: Eugenio Espejo
+Dirección: CALLE J OE7101 OE7 ALONSO DE TORRES
+Plazas: 30
+LATITUD: -0.163350
+LONGITUD: -78.497052
+---
