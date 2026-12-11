@@ -1,0 +1,11 @@
+langchain>=1.0
+langchain-google-genai
+langchain-chroma
+chromadb
+langgraph
+osmnx>=2.0
+networkx
+folium
+pillow
+python-dotenv
+scikit-learn
